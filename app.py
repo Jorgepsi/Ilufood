@@ -1,3 +1,5 @@
+import os
+
 print("""
 ██╗██╗░░░░░██╗░░░██╗███████╗░█████╗░░█████╗░██████╗░
 ██║██║░░░░░██║░░░██║██╔════╝██╔══██╗██╔══██╗██╔══██╗
@@ -7,12 +9,25 @@ print("""
 ╚═╝╚══════╝░╚═════╝░╚═╝░░░░░░╚════╝░░╚════╝░╚═════╝░
 """)
 
-
 print('1. cadastrar restaurante')
 print('2. Listar restaurantes')
 print('3. ativar restaurante')
 print('4. Sair')
 
+opcao_escolhida = int(input('Escolha uma opção:'))
+# opcao_escolhida = int(opcao_escolhida)
 
-opcao_escolhida = input('Escolha uma opção:')
-print(f'Você escolheu a opção {opcao_escolhida}')
+def finalizar_app():
+    os.system('cls')
+    # os.system('clear') no macOS ou Linux
+    print('finalizando app\n')
+
+
+if opcao_escolhida == 1:
+    print('Cadastrar restaurante')
+elif opcao_escolhida == 2:
+    print('Listar restaurantes')
+elif opcao_escolhida == 3:
+    print('Ativar restaurante')
+else:
+    finalizar_app()
